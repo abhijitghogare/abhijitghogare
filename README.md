@@ -1,6 +1,6 @@
 # Hi, I'm Abhijit Ghogare 👋
 
-### Full Stack Developer | Java Developer | MCA Graduate
+### Full Stack Developer | Java Developer 
 
 I am an MCA graduate passionate about building scalable, user-friendly web applications and solving real-world problems through technology.
 
